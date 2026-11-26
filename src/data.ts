@@ -19,6 +19,45 @@ import type { ChangelogEntry } from "./types";
  */
 export const changelogEntries: ChangelogEntry[] = [
     {
+        version: "1.28.0",
+        date: "2026-11-26",
+        title: {
+            en: "Report a trainer profile or review",
+            cs: "Nahlášení profilu trenéra nebo hodnocení",
+            de: "Trainerprofil oder Bewertung melden",
+            fr: "Signaler un profil d'entraîneur ou un avis",
+            ru: "Пожаловаться на профиль тренера или отзыв",
+            uk: "Поскаржитися на профіль тренера або відгук",
+            pl: "Zgłoś profil trenera lub opinię",
+        },
+        changes: [
+            {
+                type: "added",
+                text: {
+                    en: "If a trainer profile or a review in the trainer catalog is offensive, harassing or spam, you can report it: open the ⋯ menu on the profile, or Report on the review, pick a reason and add a note if you like. We look at every report within 24 hours and remove content that breaks the rules.",
+                    cs: "Pokud je profil trenéra nebo hodnocení v katalogu trenérů urážlivé, obtěžující nebo spam, můžete ho nahlásit: otevřete nabídku ⋯ na profilu nebo Nahlásit u hodnocení, vyberte důvod a případně připište poznámku. Každé nahlášení prověříme do 24 hodin a obsah, který porušuje pravidla, odstraníme.",
+                    de: "Wenn ein Trainerprofil oder eine Bewertung im Trainerkatalog beleidigend, belästigend oder Spam ist, kannst du es melden: Öffne das ⋯-Menü im Profil oder Melden bei der Bewertung, wähle einen Grund und füge bei Bedarf eine Notiz hinzu. Wir prüfen jede Meldung innerhalb von 24 Stunden und entfernen Inhalte, die gegen die Regeln verstoßen.",
+                    fr: "Si un profil d'entraîneur ou un avis du catalogue des entraîneurs est offensant, harcelant ou du spam, vous pouvez le signaler : ouvrez le menu ⋯ du profil, ou Signaler sur l'avis, choisissez un motif et ajoutez une note si vous le souhaitez. Nous examinons chaque signalement sous 24 heures et supprimons les contenus qui enfreignent les règles.",
+                    ru: "Если профиль тренера или отзыв в каталоге тренеров оскорбителен, содержит преследование или спам, вы можете пожаловаться: откройте меню ⋯ в профиле или «Пожаловаться» у отзыва, выберите причину и при желании добавьте комментарий. Мы рассматриваем каждую жалобу в течение 24 часов и удаляем контент, нарушающий правила.",
+                    uk: "Якщо профіль тренера або відгук у каталозі тренерів образливий, містить переслідування чи спам, ви можете поскаржитися: відкрийте меню ⋯ у профілі або «Поскаржитися» біля відгуку, оберіть причину й за бажанням додайте коментар. Ми розглядаємо кожну скаргу протягом 24 годин і видаляємо вміст, що порушує правила.",
+                    pl: "Jeśli profil trenera lub opinia w katalogu trenerów jest obraźliwa, nękająca albo to spam, możesz to zgłosić: otwórz menu ⋯ na profilu albo Zgłoś przy opinii, wybierz powód i w razie potrzeby dodaj notatkę. Sprawdzamy każde zgłoszenie w ciągu 24 godzin i usuwamy treści, które łamią zasady.",
+                },
+            },
+            {
+                type: "improved",
+                text: {
+                    en: "PowerTrainer has its own privacy policy and terms of service, written for the web app and the mobile apps, and a new contact page. You find them in the footer of powertrainer.online and when you complete your profile.",
+                    cs: "PowerTrainer má vlastní zásady ochrany osobních údajů a obchodní podmínky, napsané pro webovou i mobilní aplikaci, a novou kontaktní stránku. Najdete je v patičce powertrainer.online a při dokončení profilu.",
+                    de: "PowerTrainer hat eine eigene Datenschutzerklärung und eigene Nutzungsbedingungen, geschrieben für die Web-App und die mobilen Apps, sowie eine neue Kontaktseite. Du findest sie in der Fußzeile von powertrainer.online und beim Vervollständigen deines Profils.",
+                    fr: "PowerTrainer dispose de sa propre politique de confidentialité et de ses propres conditions d'utilisation, rédigées pour l'application web et les applications mobiles, ainsi que d'une nouvelle page de contact. Vous les trouvez en bas de powertrainer.online et lorsque vous complétez votre profil.",
+                    ru: "У PowerTrainer теперь собственная политика конфиденциальности и условия использования, написанные для веб-приложения и мобильных приложений, а также новая страница контактов. Вы найдёте их внизу powertrainer.online и при заполнении профиля.",
+                    uk: "У PowerTrainer тепер власна політика конфіденційності та умови використання, написані для веб-застосунку й мобільних застосунків, а також нова сторінка контактів. Ви знайдете їх унизу powertrainer.online і під час заповнення профілю.",
+                    pl: "PowerTrainer ma teraz własną politykę prywatności i regulamin, napisane dla aplikacji webowej i mobilnej, oraz nową stronę kontaktową. Znajdziesz je w stopce powertrainer.online i przy uzupełnianiu profilu.",
+                },
+            },
+        ],
+    },
+    {
         version: "1.27.2",
         date: "2026-10-28",
         title: {
