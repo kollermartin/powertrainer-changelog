@@ -19,6 +19,45 @@ import type { ChangelogEntry } from "./types";
  */
 export const changelogEntries: ChangelogEntry[] = [
     {
+        version: "1.29.0",
+        date: "2026-12-07",
+        title: {
+            en: "PowerTrainer for iPhone and Android",
+            cs: "PowerTrainer pro iPhone a Android",
+            de: "PowerTrainer für iPhone und Android",
+            fr: "PowerTrainer pour iPhone et Android",
+            ru: "PowerTrainer для iPhone и Android",
+            uk: "PowerTrainer для iPhone та Android",
+            pl: "PowerTrainer na iPhone'a i Androida",
+        },
+        changes: [
+            {
+                type: "added",
+                text: {
+                    en: "PowerTrainer is now a mobile app, free on the App Store and Google Play. Sign in with the account you already have: your trainings, logged sets, form videos, chat with your trainer or clients, exercises, competitions and personal bests are all there, and notifications arrive as push notifications on your phone.",
+                    cs: "PowerTrainer je teď i mobilní aplikace, zdarma v App Storu a na Google Play. Přihlaste se účtem, který už máte: najdete tam své tréninky, zapsané série, videa techniky, chat s trenérem nebo klienty, cviky, soutěže i osobní rekordy a upozornění vám přijdou jako push notifikace do telefonu.",
+                    de: "PowerTrainer gibt es jetzt als mobile App, kostenlos im App Store und bei Google Play. Melde dich mit deinem bestehenden Konto an: Deine Trainings, eingetragenen Sätze, Technikvideos, der Chat mit deinem Trainer oder deinen Klienten, Übungen, Wettkämpfe und Bestleistungen sind alle da, und Benachrichtigungen kommen als Push-Mitteilungen aufs Handy.",
+                    fr: "PowerTrainer est désormais une application mobile, gratuite sur l'App Store et Google Play. Connectez-vous avec le compte que vous avez déjà : vos entraînements, séries enregistrées, vidéos de technique, la discussion avec votre entraîneur ou vos clients, exercices, compétitions et records personnels s'y trouvent, et les notifications arrivent en notifications push sur votre téléphone.",
+                    ru: "PowerTrainer теперь есть в виде мобильного приложения, бесплатно в App Store и Google Play. Войдите с уже существующим аккаунтом: ваши тренировки, записанные подходы, видео техники, чат с тренером или клиентами, упражнения, соревнования и личные рекорды — всё на месте, а уведомления приходят на телефон как push-уведомления.",
+                    uk: "PowerTrainer тепер є мобільним застосунком, безкоштовно в App Store і Google Play. Увійдіть з уже наявним обліковим записом: ваші тренування, записані підходи, відео техніки, чат із тренером або клієнтами, вправи, змагання та особисті рекорди — усе на місці, а сповіщення надходять на телефон як push-сповіщення.",
+                    pl: "PowerTrainer jest teraz aplikacją mobilną, za darmo w App Store i Google Play. Zaloguj się kontem, które już masz: Twoje treningi, zapisane serie, filmy z techniką, czat z trenerem lub klientami, ćwiczenia, zawody i rekordy osobiste są na miejscu, a powiadomienia przychodzą na telefon jako powiadomienia push.",
+                },
+            },
+            {
+                type: "added",
+                text: {
+                    en: "On a phone, the web app and powertrainer.online show a banner that opens the app in your store, and the web app's menu has Get the app.",
+                    cs: "Na telefonu zobrazí webová aplikace i powertrainer.online banner, který otevře aplikaci ve vašem obchodě, a v nabídce webové aplikace najdete Stáhni si aplikaci.",
+                    de: "Auf dem Handy zeigen die Web-App und powertrainer.online ein Banner, das die App in deinem Store öffnet, und im Menü der Web-App findest du Hol dir die App.",
+                    fr: "Sur un téléphone, l'application web et powertrainer.online affichent une bannière qui ouvre l'application dans votre store, et le menu de l'application web propose Téléchargez l'application.",
+                    ru: "На телефоне веб-приложение и powertrainer.online показывают баннер, который открывает приложение в вашем магазине, а в меню веб-приложения есть пункт «Скачайте приложение».",
+                    uk: "На телефоні веб-застосунок і powertrainer.online показують банер, який відкриває застосунок у вашому магазині, а в меню веб-застосунку є пункт «Завантажте застосунок».",
+                    pl: "Na telefonie aplikacja webowa i powertrainer.online pokazują baner, który otwiera aplikację w Twoim sklepie, a w menu aplikacji webowej znajdziesz Pobierz aplikację.",
+                },
+            },
+        ],
+    },
+    {
         version: "1.28.0",
         date: "2026-11-26",
         title: {
