@@ -19,6 +19,33 @@ import type { ChangelogEntry } from "./types";
  */
 export const changelogEntries: ChangelogEntry[] = [
     {
+        version: "1.29.1",
+        date: "2026-12-11",
+        title: {
+            en: "Create a tutorial right from the exercise form",
+            cs: "Tutoriál vytvoříte přímo z formuláře cviku",
+            de: "Tutorial direkt im Übungsformular erstellen",
+            fr: "Créez un tutoriel directement depuis le formulaire d'exercice",
+            ru: "Обучающее видео прямо из формы упражнения",
+            uk: "Навчальне відео просто з форми вправи",
+            pl: "Utwórz tutorial prosto z formularza ćwiczenia",
+        },
+        changes: [
+            {
+                type: "improved",
+                text: {
+                    en: "When you create or edit an exercise, the list of PowerTrainer tutorials now ends with New tutorial. It opens the tutorial form on top of the exercise, with the exercise name as the title, and puts the new tutorial into the exercise when you submit. The video keeps uploading in the background, so you can save the exercise straight away.",
+                    cs: "Když vytváříte nebo upravujete cvik, seznam tutoriálů PowerTrainer teď končí položkou Nový tutoriál. Otevře formulář tutoriálu nad cvikem, s názvem cviku jako nadpisem, a po odeslání nový tutoriál ke cviku rovnou přiřadí. Video se dál nahrává na pozadí, takže cvik můžete uložit hned.",
+                    de: "Wenn du eine Übung anlegst oder bearbeitest, endet die Liste der PowerTrainer-Tutorials jetzt mit Neues Tutorial. Damit öffnet sich das Tutorial-Formular über der Übung, mit dem Namen der Übung als Titel, und nach dem Absenden steht das neue Tutorial direkt in der Übung. Das Video lädt im Hintergrund weiter hoch, du kannst die Übung also sofort speichern.",
+                    fr: "Quand vous créez ou modifiez un exercice, la liste des tutoriels PowerTrainer se termine désormais par Nouveau tutoriel. Il ouvre le formulaire du tutoriel par-dessus l'exercice, avec le nom de l'exercice comme titre, et place le nouveau tutoriel dans l'exercice dès que vous l'envoyez. La vidéo continue de se téléverser en arrière-plan, vous pouvez donc enregistrer l'exercice tout de suite.",
+                    ru: "Когда вы создаёте или изменяете упражнение, список обучающих видео PowerTrainer теперь заканчивается пунктом «Новый материал». Он открывает форму обучающего видео поверх упражнения, с названием упражнения в качестве заголовка, и после отправки сразу подставляет новое видео в упражнение. Видео продолжает загружаться в фоне, поэтому упражнение можно сохранить сразу.",
+                    uk: "Коли ви створюєте або змінюєте вправу, список навчальних відео PowerTrainer тепер закінчується пунктом «Новий матеріал». Він відкриває форму навчального відео поверх вправи, з назвою вправи як заголовком, і після надсилання одразу підставляє нове відео у вправу. Відео далі завантажується у фоні, тож вправу можна зберегти одразу.",
+                    pl: "Gdy tworzysz lub edytujesz ćwiczenie, lista poradników PowerTrainer kończy się teraz pozycją Nowy poradnik. Otwiera ona formularz poradnika nad ćwiczeniem, z nazwą ćwiczenia jako tytułem, i po wysłaniu od razu wstawia nowy poradnik do ćwiczenia. Film dalej wgrywa się w tle, więc ćwiczenie możesz zapisać od razu.",
+                },
+            },
+        ],
+    },
+    {
         version: "1.29.0",
         date: "2026-12-07",
         title: {
