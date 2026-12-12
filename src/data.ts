@@ -19,6 +19,33 @@ import type { ChangelogEntry } from "./types";
  */
 export const changelogEntries: ChangelogEntry[] = [
     {
+        version: "1.30.0",
+        date: "2026-12-12",
+        title: {
+            en: "Tell your trainer how you feel",
+            cs: "Dejte trenérovi vědět, jak se cítíte",
+            de: "Sag deinem Trainer, wie du dich fühlst",
+            fr: "Dites à votre entraîneur comment vous vous sentez",
+            ru: "Расскажите тренеру о своём самочувствии",
+            uk: "Розкажіть тренерові про своє самопочуття",
+            pl: "Powiedz trenerowi, jak się czujesz",
+        },
+        changes: [
+            {
+                type: "added",
+                text: {
+                    en: "The training review now has an optional How do you feel? check-in. Rate your sleep, fatigue, pain and motivation on a five-step scale from red to green, and say where it hurts if you have pain. It saves with your review, with or without text, and your trainer sees it on the training so they can adjust your plan in time.",
+                    cs: "Hodnocení tréninku má nově nepovinnou část Jak se cítíš? Ohodnoťte spánek, únavu, bolest a motivaci na pětistupňové škále od červené po zelenou, a pokud vás něco bolí, napište kde. Uloží se spolu s hodnocením, s textem i bez něj, a trenér ji uvidí u tréninku, takže může plán včas upravit.",
+                    de: "Das Trainings-Feedback hat jetzt einen optionalen Check-in Wie fühlst du dich? Bewerte Schlaf, Müdigkeit, Schmerz und Motivation auf einer fünfstufigen Skala von Rot bis Grün und gib an, wo es weh tut, wenn du Schmerzen hast. Er wird mit deinem Feedback gespeichert, mit oder ohne Text, und dein Trainer sieht ihn beim Training, damit er deinen Plan rechtzeitig anpassen kann.",
+                    fr: "Le retour sur l'entraînement propose désormais un bilan facultatif Comment te sens-tu ? Notez votre sommeil, votre fatigue, votre douleur et votre motivation sur une échelle de cinq niveaux, du rouge au vert, et indiquez où vous avez mal en cas de douleur. Il est enregistré avec votre retour, avec ou sans texte, et votre entraîneur le voit sur l'entraînement pour adapter votre plan à temps.",
+                    ru: "В отзыве о тренировке появился необязательный блок «Как самочувствие?». Оцените сон, усталость, боль и мотивацию по пятиступенчатой шкале от красного до зелёного и укажите, где болит, если есть боль. Он сохраняется вместе с отзывом, с текстом или без, а тренер видит его в тренировке и может вовремя скорректировать план.",
+                    uk: "У відгуку про тренування з'явився необов'язковий блок «Як самопочуття?». Оцініть сон, втому, біль і мотивацію за п'ятиступеневою шкалою від червоного до зеленого та вкажіть, де болить, якщо є біль. Він зберігається разом із відгуком, з текстом чи без, а тренер бачить його в тренуванні й може вчасно скоригувати план.",
+                    pl: "Ocena treningu ma teraz opcjonalną część Jak się czujesz? Oceń sen, zmęczenie, ból i motywację w pięciostopniowej skali od czerwonego do zielonego, a jeśli coś boli, napisz gdzie. Zapisuje się razem z oceną, z tekstem lub bez, a trener widzi ją przy treningu i może na czas dostosować plan.",
+                },
+            },
+        ],
+    },
+    {
         version: "1.29.1",
         date: "2026-12-11",
         title: {
